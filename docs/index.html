@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" type="text/css" href="../assets/stylesheet.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profos Linux</title>
+    <link rel="icon" type="image/x-icon" href="../images/ProfosSystems2.svg">
+</head>
+<body>
+    <header>
+        <a class="logo-link" href="../index.html"><img class="logo" src="../images/ProfosSystems2.svg" alt="Profos Logo"></a>
+        <nav>
+            <ul>
+                <a href="../index.html"><li>About</li></a>
+                <a href="../systems/index.html"><li>Systems</li></a>
+                <a href="../creator/index.html"><li>Creator</li></a>
+                <a href="index.html"><li>Documentation</li></a>
+            </ul>
+        </nav>
+    </header>
+    <div class="content">
+        <h1 class="main_title">System Documentation</h1>
+        <div class="card-container visible">
+            <div class="card" onclick="showDocumentation('doc1')">Profos Systems Linux 1.0 (Odin) Physical Install BIOS</div>
+            <div class="card" onclick="showDocumentation('doc2')">Profos Systems Linux 1.1 (Odin) Physical Install UEFI</div>
+            <div class="card" onclick="showDocumentation('doc3')">Profos Systems Linux 1.0 (Odin) Install Docker Container</div>
+        </div>
+        <div id="documentation" class="documentation" onclick="showCardMenu()"></div>
+
+        </div>
+    </div>
+    <script src="../assets/documentation.js"></script>
+</body>
+</html>
